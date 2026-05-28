@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop - Cuidado com Amor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🐾 PetShop</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header/Banner -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h2>Bem-vindo ao PetShop</h2>
+            <p>Cuidado com Amor para seu Melhor Amigo</p>
+            <button class="btn btn-primary" onclick="scrollToSection('servicos')">Nossos Serviços</button>
+        </div>
+    </header>
+
+    <!-- Serviços -->
+    <section class="servicos" id="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="servicos-grid">
+                <div class="servico-card">
+                    <span class="icone">✂️</span>
+                    <h3>Banho e Tosa</h3>
+                    <p>Banho completo com produtos premium e tosa profissional</p>
+                </div>
+                <div class="servico-card">
+                    <span class="icone">🦷</span>
+                    <h3>Limpeza Dental</h3>
+                    <p>Higiene e saúde bucal para seu pet</p>
+                </div>
+                <div class="servico-card">
+                    <span class="icone">💅</span>
+                    <h3>Manicure Pet</h3>
+                    <p>Corte de unhas e hidratação de patas</p>
+                </div>
+                <div class="servico-card">
+                    <span class="icone">🏥</span>
+                    <h3>Consulta Veterinária</h3>
+                    <p>Atendimento veterinário especializado</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendamento de Serviços -->
+    <section class="agendamento" id="agendamento">
+        <div class="container">
+            <h2>Agende um Serviço</h2>
+            <form id="agendamento-form" class="form-agendamento">
+                <div class="form-group">
+                    <label for="nome-pet">Nome do Pet:</label>
+                    <input type="text" id="nome-pet" name="nome-pet" required>
+                </div>
+                <div class="form-group">
+                    <label for="tipo-pet">Tipo de Animal:</label>
+                    <select id="tipo-pet" name="tipo-pet" required>
+                        <option value="">Selecione...</option>
+                        <option value="cachorro">Cachorro</option>
+                        <option value="gato">Gato</option>
+                        <option value="outro">Outro</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="servico">Serviço:</label>
+                    <select id="servico" name="servico" required>
+                        <option value="">Selecione...</option>
+                        <option value="banho">Banho e Tosa</option>
+                        <option value="limpeza">Limpeza Dental</option>
+                        <option value="manicure">Manicure Pet</option>
+                        <option value="consulta">Consulta Veterinária</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="data">Data:</label>
+                    <input type="date" id="data" name="data" required>
+                </div>
+                <div class="form-group">
+                    <label for="hora">Hora:</label>
+                    <input type="time" id="hora" name="hora" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Agendar</button>
+            </form>
+            <div id="agendamento-mensagem" class="mensagem" style="display: none;"></div>
+        </div>
+    </section>
+
+    <!-- Galeria de Fotos -->
+    <section class="galeria" id="galeria">
+        <div class="container">
+            <h2>Galeria de Fotos</h2>
+            <div class="galeria-grid">
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1633722715463-d30628519d58?w=400&h=300&fit=crop" alt="Cachorro feliz">
+                    <p>Banho e Tosa</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1615751072497-5f5169febe17?w=400&h=300&fit=crop" alt="Gato cuidado">
+                    <p>Cuidado Felino</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1587300411107-ec1081863033?w=400&h=300&fit=crop" alt="Pet feliz">
+                    <p>Serviço Premium</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1584466990008-ceb4971b92ca?w=400&h=300&fit=crop" alt="Consulta">
+                    <p>Consulta Veterinária</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1560029842-ece1dd6ad7d1?w=400&h=300&fit=crop" alt="Pets brincando">
+                    <p>Área de Recreação</p>
+                </div>
+                <div class="galeria-item">
+                    <img src="https://images.unsplash.com/photo-1558882224-ddb15394368d?w=400&h=300&fit=crop" alt="Massagem pet">
+                    <p>Terapia e Bem-estar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulário de Contato -->
+    <section class="contato" id="contato">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <div class="contato-content">
+                <div class="contato-info">
+                    <h3>Informações de Contato</h3>
+                    <p><strong>📍 Endereço:</strong> Rua das Patas, 123 - São Paulo, SP</p>
+                    <p><strong>📞 Telefone:</strong> (11) 99999-9999</p>
+                    <p><strong>📧 Email:</strong> contato@petshop.com.br</p>
+                    <p><strong>⏰ Horário:</strong> Seg-Sex: 9h-18h | Sab: 9h-14h</p>
+                </div>
+                <form id="contato-form" class="form-contato">
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefone-contato">Telefone:</label>
+                        <input type="tel" id="telefone-contato" name="telefone-contato" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="assunto">Assunto:</label>
+                        <input type="text" id="assunto" name="assunto" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+                </form>
+                <div id="contato-mensagem" class="mensagem" style="display: none;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 PetShop - Cuidado com Amor. Todos os direitos reservados.</p>
+            <p>Desenvolvido com ❤️ para seus pets</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
